@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>بونص بدون إيداع — موقع عربي بسيط مهيأ لـ AdSense</title>
+  <meta name="description" content="موقع عربي بسيط: مقالات، مقارنة بونص بدون إيداع، ونصائح قبول AdSense وجلب الترافيك." />
+  <link rel="canonical" href="/" />
+  <meta name="robots" content="index,follow" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="بونص بدون إيداع — موقع عربي بسيط" />
+  <meta property="og:description" content="مقالات عربية + مساحات إعلانية جاهزة + سيو أساسي." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1640340434865-1e5a1a8e4458?q=80&w=1200&auto=format&fit=crop" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="بونص بدون إيداع — موقع عربي بسيط" />
+  <meta name="twitter:description" content="مقالات عربية + مساحات إعلانية جاهزة + سيو أساسي." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1640340434865-1e5a1a8e4458?q=80&w=1200&auto=format&fit=crop" />
+  <!-- JSON-LD: WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "بونص بدون إيداع",
+    "url": "/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f7fb;--card:#fff;--text:#111827;--muted:#6b7280;--accent:#111;--ring:#e5e7eb;--shadow:0 10px 30px rgba(0,0,0,.06)}
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{font-family:"Cairo", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;background:linear-gradient(#fff,#f7f7fb);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:auto;padding:0 16px}
+    header{position:sticky;top:0;background:rgba(255,255,255,.85);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--ring);z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:10px;align-items:center}
+    .logo{width:40px;height:40px;border-radius:14px;background:#111;color:#fff;display:grid;place-items:center;font-weight:800}
+    .hero{padding:32px 0 8px}
+    .hero h1{font-size:28px;line-height:1.2;margin:0 0 8px;font-weight:800}
+    .hero p{color:var(--muted);margin:0 0 12px}
+    .grid{display:grid;gap:16px}
+    @media (min-width: 768px){.grid-3{grid-template-columns:repeat(3,1fr)}.hero h1{font-size:36px}}
+    .card{background:var(--card);border:1px solid var(--ring);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+    .card img{width:100%;height:180px;object-fit:cover}
+    .card-body{padding:14px}
+    .meta{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+    .title{font-weight:800;margin:6px 0}
+    .excerpt{color:var(--muted);font-size:14px;margin:6px 0 0}
+    .pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#f3f4f6;color:#111;font-size:12px;margin:8px 6px 0 0}
+    .ad{border:2px dashed #d1d5db;border-radius:16px;padding:14px;text-align:center;font-size:14px;color:#374151;background:#fff}
+    footer{padding:40px 0;text-align:center;color:var(--muted);font-size:12px}
+    .section{margin:22px 0}
+    .btn{display:inline-block;background:#111;color:#fff;border-radius:12px;padding:10px 14px;font-weight:600}
+    .row{display:grid;gap:16px}
+    @media (min-width: 768px){.row-3{grid-template-columns:2fr 1fr 1fr}}
+    /* dialog */
+    dialog{border:none;border-radius:18px;box-shadow:var(--shadow);width:min(760px,92vw);}
+    dialog::backdrop{background:rgba(0,0,0,.4)}
+    .prose{line-height:1.9}
+    .prose h3{margin:.8em 0 .4em;font-size:18px}
+    blockquote{border-right:4px solid #e5e7eb;margin:8px 0;padding:8px 12px;background:#fafafa}
+    code{background:#f3f4f6;border-radius:6px;padding:2px 6px;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace}
+    form input[type="email"]{width:100%;padding:10px 12px;border:1px solid var(--ring);border-radius:12px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">ب</div>
+        <div>
+          <div style="font-weight:800;line-height:1">بونص بدون إيداع</div>
+          <div style="font-size:12px;color:var(--muted)">محتوى عربي • أدلة • مقارنات</div>
+        </div>
+      </div>
+      <nav style="display:flex;gap:14px;font-size:14px">
+        <a href="#home">الرئيسية</a>
+        <a href="#posts">المقالات</a>
+        <a href="#about">عن الموقع</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <h1>ابدأ موقعك واربح من AdSense — قالب HTML عربي خفيف</h1>
+      <p>سيو أساسي، مساحات إعلانية جاهزة، ومقالات نموذجية قابلة للتعديل.</p>
+      <div class="ad" id="ad-top">
+        <strong>مساحة إعلانية (AdSense Placeholder)</strong><br>
+        ضع كود AdSense هنا.
+        <!--
+        ✅ فعّل إعلانات AdSense عبر إضافة هذا الكود (بدّل الـ client والـ slot):
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-xxxxxxxxxxxxxxxx" crossorigin="anonymous"></script>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-xxxxxxxxxxxxxxxx" data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        -->
+      </div>
+    </section>
+
+    <section class="section" id="posts">
+      <div class="grid grid-3">
+        <!-- Card 1 -->
+        <article class="card" data-post="no-deposit-bonus-overview">
+          <img src="https://images.unsplash.com/photo-1640340434865-1e5a1a8e4458?q=80&w=1200&auto=format&fit=crop" alt="no deposit" />
+          <div class="card-body">
+            <div class="meta"><span>24/08/2025</span><span>•</span><span>6 دقائق قراءة</span></div>
+            <h3 class="title">أفضل طرق الاستفادة من بونص بدون إيداع (دليل عملي للمبتدئين)</h3>
+            <p class="excerpt">تعرف على كيف تبدأ ببونص بدون إيداع ومتى يكون مفيدًا وكيف تتجنب الشروط المعقدة.</p>
+            <div><span class="pill">بونص</span><span class="pill">تداول</span><span class="pill">فوركس</span></div>
+          </div>
+        </article>
+        <!-- Card 2 -->
+        <article class="card" data-post="adsense-approval-checklist">
+          <img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?q=80&w=1200&auto=format&fit=crop" alt="adsense" />
+          <div class="card-body">
+            <div class="meta"><span>24/08/2025</span><span>•</span><span>5 دقائق قراءة</span></div>
+            <h3 class="title">قائمة التحقق للحصول على قبول AdSense من أول مرة</h3>
+            <p class="excerpt">٣ صفحات إلزامية، ١٥+ مقال فريد، سرعة تحميل، وتجربة مستخدم واضحة — أهم عوامل القبول.</p>
+            <div><span class="pill">AdSense</span><span class="pill">سيو</span></div>
+          </div>
+        </article>
+        <!-- Card 3 -->
+        <article class="card" data-post="traffic-quick-wins-morocco">
+          <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?q=80&w=1200&auto=format&fit=crop" alt="traffic" />
+          <div class="card-body">
+            <div class="meta"><span>24/08/2025</span><span>•</span><span>7 دقائق قراءة</span></div>
+            <h3 class="title">7 طرق سريعة لجلب ترافيك مجاني للمحتوى العربي (خصوصًا المغرب)</h3>
+            <p class="excerpt">من SEO طويل الذيل، إلى تيك توك، وبرامج المقارنات — خطة عملية قابلة للتنفيذ اليوم.</p>
+            <div><span class="pill">ترافيك</span><span class="pill">سيو</span><span class="pill">تسويق</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="row row-3">
+        <div class="card" style="padding:16px">
+          <h4 style="margin:0 0 8px;font-weight:800">انضم للنشرة الأسبوعية</h4>
+          <p style="margin:0 0 10px;color:var(--muted)">أفضل العروض والمقالات كل أسبوع — بدون سبام.</p>
+          <form onsubmit="event.preventDefault(); alert('تم الاشتراك. أضف خدمة بريدية لاحقًا.');">
+            <input type="email" placeholder="بريدك الإلكتروني" required>
+            <div style="margin-top:10px"><button class="btn" type="submit">اشترك</button></div>
+          </form>
+        </div>
+        <div class="ad"><strong>مساحة إعلانية</strong><br>ضع كود الإعلان هنا.</div>
+        <div class="card" style="padding:16px">
+          <h4 style="margin:0 0 8px;font-weight:800">خطة 14 يوم للمحتوى</h4>
+          <ul style="margin:8px 0 0 0;padding:0 18px;color:#374151;font-size:14px;line-height:1.9">
+            <li>مقارنة بونص XM vs FBS (تحديث 2025).</li>
+            <li>طريقة سحب الأرباح خطوة بخطوة (صور شاشة).</li>
+            <li>أفضل 10 أسئلة شائعة عن البونص.</li>
+            <li>قاموس مصطلحات البونص (Lot, Margin...).</li>
+            <li>قائمة الوسطاء الموثوقين للمغرب.</li>
+            <li>دليل قبول AdSense للمواقع العربية.</li>
+            <li>صفحة Programmatic: "بونص {اسم الوسيط}" تلقائيًا.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="card" style="padding:16px">
+        <h2 style="margin:0 0 6px;font-weight:800">عن الموقع</h2>
+        <p class="prose" style="margin:0;color:var(--muted)">منصة عربية خفيفة لمساعدة المبتدئين في فهم عروض البونص بدون إيداع، مع نصائح لقبول AdSense وجلب الترافيك بطريقة آمنة وشفافة.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> بونص بدون إيداع — جميع الحقوق محفوظة.</div>
+      <div style="margin-top:6px">سياسة الخصوصية · اتصل بنا · إخلاء المسؤولية</div>
+    </footer>
+  </main>
+
+  <!-- Article Modal -->
+  <dialog id="postModal">
+    <article style="padding:14px 16px" class="prose">
+      <header style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+        <h2 id="postTitle" style="margin:0;font-weight:800"></h2>
+        <button class="btn" onclick="closePost()">إغلاق</button>
+      </header>
+      <div class="ad" style="margin:14px 0"><strong>مساحة إعلانية</strong></div>
+      <div id="postBody"></div>
+      <div class="ad" style="margin:14px 0"><strong>مساحة إعلانية</strong></div>
+    </article>
+  </dialog>
+
+  <script>
+    // Copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple posts content (same slugs as cards)
+    const POSTS = {
+      "no-deposit-bonus-overview": {
+        title: "أفضل طرق الاستفادة من بونص بدون إيداع (دليل عملي للمبتدئين)",
+        body: `
+          <h3>ما هو بونص بدون إيداع؟</h3>
+          <p>هو رصيد تجريبي للتداول على حساب حقيقي دون الحاجة إلى إيداع أولي. لا يمكنك سحب البونص نفسه، لكن يمكنك سحب <strong>الأرباح</strong> إذا أكملت شروطًا محددة (حجم تداول، عدد صفقات، توثيق).</p>
+          <h3>متى يكون مفيدًا؟</h3>
+          <ul>
+            <li>إذا كنت تجرب وسيطًا جديدًا دون مخاطرة.</li>
+            <li>لاختبار المنصة والتنفيذ وفروق الأسعار.</li>
+            <li>لتعلّم إدارة المخاطر برأس مال صغير.</li>
+          </ul>
+          <blockquote><strong>قاعدة ذهبية:</strong> لا تطارد شروطًا مستحيلة. إذا كان الشرط غير منطقي، انتقل لعرض آخر.</blockquote>
+          <h3>كيف أختار العرض؟</h3>
+          <ol>
+            <li>الوسيط <strong>منظم</strong> وتقييمه مرتفع.</li>
+            <li>شروط السحب <strong>واضحة ومكتوبة</strong>.</li>
+            <li>دعم فني سريع ووسائل دفع مناسبة لبلدك.</li>
+          </ol>
+          <h3>خطة تداول بسيطة</h3>
+          <ul>
+            <li>مخاطرة 1% لكل صفقة.</li>
+            <li>التركيز على زوج أو اثنين فقط.</li>
+            <li>الخروج المبكر إذا انعكس السوق 1R.</li>
+          </ul>
+          <p><em>تذكير: التداول عالي المخاطر وقد تخسر رأس المال. استعمل البونص للتعلم قبل الإيداع.</em></p>
+        `
+      },
+      "adsense-approval-checklist": {
+        title: "قائمة التحقق للحصول على قبول AdSense من أول مرة",
+        body: `
+          <h3>الصفحات الأساسية</h3>
+          <ul>
+            <li>من نحن</li>
+            <li>سياسة الخصوصية</li>
+            <li>اتصل بنا</li>
+          </ul>
+          <h3>المحتوى</h3>
+          <ul>
+            <li>على الأقل <strong>15 مقال فريد</strong> (800–1200 كلمة).</li>
+            <li>عناوين واضحة، فقرات قصيرة، صور مرخصة.</li>
+          </ul>
+          <h3>التقنية</h3>
+          <ul>
+            <li>سرعة جيدة (صور مضغوطة، كاش).</li>
+            <li>تصميم متجاوب للهاتف.</li>
+            <li>خريطة موقع وملف robots.txt.</li>
+          </ul>
+          <h3>بعد القبول</h3>
+          <ul>
+            <li>لا تضف أكثر من إعلانين في الشاشة.</li>
+            <li>لا تشجع على النقرات.</li>
+            <li>لا تستعمل ترافيك مخالف (بوتات/VPN).</li>
+          </ul>
+        `
+      },
+      "traffic-quick-wins-morocco": {
+        title: "7 طرق سريعة لجلب ترافيك مجاني للمحتوى العربي (خصوصًا المغرب)",
+        body: `
+          <ol>
+            <li><strong>سيو محلي:</strong> استهدف كلمات مثل "بونص بدون إيداع للمغرب"، "سحب أرباح XM المغرب".</li>
+            <li><strong>ريلز/تيك توك:</strong> 30–45 ثانية مع رابط في البايو.</li>
+            <li><strong>تيليجرام/واتساب:</strong> قناة للتنبيهات وروابط.</li>
+            <li><strong>Quora/Reddit بالعربي والفرنسي:</strong> أجب بإيجاز وضع رابطًا لمقال مفصل.</li>
+            <li><strong>محتوى مقارنات (Programmatic SEO):</strong> صفحات تلقائية: "مقارنة بونص {الوسيط}".</li>
+            <li><strong>شراكات مدونين:</strong> عمولة مقابل ذكر موقعك.</li>
+            <li><strong>نشرة بريدية أسبوعية:</strong> لخص أفضل 5 عروض وأرسلها.</li>
+          </ol>
+        `
+      }
+    };
+
+    // Modal logic
+    const modal = document.getElementById('postModal');
+    const postTitle = document.getElementById('postTitle');
+    const postBody = document.getElementById('postBody');
+
+    function openPost(slug){
+      const p = POSTS[slug];
+      if(!p) return;
+      postTitle.textContent = p.title;
+      postBody.innerHTML = p.body;
+      modal.showModal();
+    }
+    function closePost(){ modal.close(); }
+    window.closePost = closePost;
+
+    // Attach click handlers to cards
+    document.querySelectorAll('[data-post]').forEach(card=>{
+      card.addEventListener('click', ()=> openPost(card.getAttribute('data-post')));
+    });
+
+    // Smooth scroll for nav
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id=a.getAttribute('href').substring(1);
+        const el=document.getElementById(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth',block:'start'}); }
+      });
+    });
+  </script>
+</body>
+</html>
